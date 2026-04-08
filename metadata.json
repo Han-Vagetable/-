@@ -1,0 +1,5 @@
+{
+  "name": "磁流体发电机变体动画",
+  "description": "可视化正离子束在正交电磁场中运动、积累电荷并最终达到稳态的物理过程。",
+  "requestFramePermissions": []
+}
